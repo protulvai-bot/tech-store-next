@@ -1,0 +1,1666 @@
+{
+ "source": "index.html (original)",
+ "categories": [
+  {
+   "slug": "ebooks",
+   "name": "E-books & Guides",
+   "nameBn": "ইবুক ও গাইড",
+   "description": "Educational PDFs, practical guides, business e-books and learning resources.",
+   "order": 0,
+   "visible": true
+  },
+  {
+   "slug": "prompts",
+   "name": "Prompt Packs",
+   "nameBn": "প্রম্পট প্যাক",
+   "description": "ChatGPT and Claude prompts and specialised prompt collections.",
+   "order": 1,
+   "visible": true
+  },
+  {
+   "slug": "templates",
+   "name": "Templates",
+   "nameBn": "টেমপ্লেট",
+   "description": "Business, Notion and Excel templates, documents and productivity kits.",
+   "order": 2,
+   "visible": true
+  },
+  {
+   "slug": "content",
+   "name": "Content Packs",
+   "nameBn": "কনটেন্ট প্যাক",
+   "description": "Social content, captions, scripts and ready-to-use marketing bundles.",
+   "order": 3,
+   "visible": true
+  },
+  {
+   "slug": "designs",
+   "name": "Designs",
+   "nameBn": "ডিজাইন",
+   "description": "Social designs, graphics, posters and branding assets.",
+   "order": 4,
+   "visible": true
+  },
+  {
+   "slug": "apps",
+   "name": "Apps",
+   "nameBn": "অ্যাপস",
+   "description": "Productivity tools, digital utilities and software products.",
+   "order": 5,
+   "visible": true
+  },
+  {
+   "slug": "free",
+   "name": "Free Resources",
+   "nameBn": "ফ্রি রিসোর্স",
+   "description": "Free guides and articles to get started. No payment needed, ever.",
+   "order": 6,
+   "visible": true
+  },
+  {
+   "slug": "services",
+   "name": "Services",
+   "nameBn": "সার্ভিস",
+   "description": "Done-for-you setup services by Grafexo, ordered through the Facebook Page.",
+   "order": 7,
+   "visible": true
+  }
+ ],
+ "products": [
+  {
+   "slug": "ai-video-mastery-create-viral-reels-and-shorts-with-ai-tools",
+   "order": 1,
+   "name": "AI Video Mastery — Create Viral Reels & Shorts with AI Tools",
+   "categoryId": "ebooks",
+   "description": "A complete practical guide to creating viral Reels and Shorts with AI tools.",
+   "price": 1999,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": true,
+   "format": "PDF, 122 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "122-page PDF ebook",
+    "10 practical chapters",
+    "Copy-ready AI prompts",
+    "7-day action plan"
+   ],
+   "learn": [
+    "Hooks and scripts that hold attention",
+    "AI voice, visuals and CapCut editing workflow",
+    "Titles, thumbnails and a posting system",
+    "Playbooks for Facebook, YouTube, Instagram and TikTok"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com/l/dvbst",
+   "externalUrl": "",
+   "coverImage": "/covers/ai_video_mastery.jpg",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "AI Video Mastery — Create Viral Reels & Shorts with AI Tools | Tech Store",
+    "description": "A complete practical guide to creating viral Reels and Shorts with AI tools."
+   }
+  },
+  {
+   "slug": "ai-powered-business-premium-bundle",
+   "order": 2,
+   "name": "AI-Powered Business — Premium Bundle",
+   "categoryId": "ebooks",
+   "description": "Two complete ebooks in one bundle: AI-Powered Business and Freelancing with AI.",
+   "price": 2999,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": true,
+   "format": "PDF bundle, 2 ebooks",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "AI-Powered Business ebook (PDF)",
+    "Freelancing with AI ebook (PDF)",
+    "Premium Edition 2026 content"
+   ],
+   "learn": [
+    "Build a business around AI services",
+    "Freelancing with AI, from zero to first client",
+    "Practical systems and checklists"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com/l/jvhzzad",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "AI-Powered Business — Premium Bundle | Tech Store",
+    "description": "Two complete ebooks in one bundle: AI-Powered Business and Freelancing with AI."
+   }
+  },
+  {
+   "slug": "bangla-ai-guide",
+   "order": 3,
+   "name": "Bangla AI Guide",
+   "categoryId": "ebooks",
+   "description": "A beginner-friendly Bangla guide to using AI tools with confidence.",
+   "price": 499,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": true,
+   "format": "PDF, 28 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "28-page PDF ebook in Bangla",
+    "Step-by-step free tool guides",
+    "Sample prompts with explanations",
+    "7-day start plan and final checklist"
+   ],
+   "learn": [
+    "Fully written in Bangla script",
+    "ChatGPT, Claude, Gemini and Kimi covered",
+    "AI image, voice and video basics",
+    "Scam safety for Bangladeshi users"
+   ],
+   "language": "Bangla",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Bangla AI Guide | Tech Store",
+    "description": "A beginner-friendly Bangla guide to using AI tools with confidence."
+   }
+  },
+  {
+   "slug": "freelancing-roadmap-bangla",
+   "order": 4,
+   "name": "Freelancing Roadmap (Bangla)",
+   "categoryId": "ebooks",
+   "description": "A 90-day Bangla roadmap from choosing a skill to landing a first freelance client.",
+   "price": 499,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": true,
+   "format": "PDF, 21 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "21-page PDF roadmap in Bangla",
+    "13-week plan, days 1 to 90",
+    "Pricing table in USD and BDT",
+    "30-day day-by-day checklist"
+   ],
+   "learn": [
+    "Skill selection with honest difficulty notes",
+    "Fiverr, Upwork and local client routes",
+    "Payoneer, bKash and bank payments explained",
+    "Scams to avoid"
+   ],
+   "language": "Bangla",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Freelancing Roadmap (Bangla) | Tech Store",
+    "description": "A 90-day Bangla roadmap from choosing a skill to landing a first freelance client."
+   }
+  },
+  {
+   "slug": "capcut-video-editing-guide-bangla",
+   "order": 5,
+   "name": "CapCut Video Editing Guide (Bangla)",
+   "categoryId": "ebooks",
+   "description": "A complete Bangla guide to editing scroll-stopping videos in CapCut.",
+   "price": 499,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": true,
+   "format": "PDF, 28 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "28-page PDF guide in Bangla",
+    "Export settings for Reels and Shorts",
+    "Full worked example: a 60-second reel",
+    "7-day practice plan"
+   ],
+   "learn": [
+    "Captions, effects, audio and colour in CapCut",
+    "Speed ramping and templates",
+    "Copyright-safe music guidance",
+    "Common editing mistakes to avoid"
+   ],
+   "language": "Bangla",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "CapCut Video Editing Guide (Bangla) | Tech Store",
+    "description": "A complete Bangla guide to editing scroll-stopping videos in CapCut."
+   }
+  },
+  {
+   "slug": "canva-design-guide-bangla",
+   "order": 6,
+   "name": "Canva Design Guide (Bangla)",
+   "categoryId": "ebooks",
+   "description": "Learn poster, thumbnail and logo design with free Canva, in Bangla.",
+   "price": 399,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 17 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "17-page PDF guide in Bangla",
+    "5 step-by-step design walkthroughs",
+    "Free vs Pro limits explained honestly",
+    "8 practice exercises"
+   ],
+   "learn": [
+    "Posters, thumbnails, logos and covers",
+    "Colour, fonts and spacing principles",
+    "Brand kit workarounds on the free plan",
+    "Correct sizes and export settings"
+   ],
+   "language": "Bangla",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Canva Design Guide (Bangla) | Tech Store",
+    "description": "Learn poster, thumbnail and logo design with free Canva, in Bangla."
+   }
+  },
+  {
+   "slug": "youtube-channel-start-guide-bangla",
+   "order": 7,
+   "name": "YouTube Channel Start Guide (Bangla)",
+   "categoryId": "ebooks",
+   "description": "Start and grow a YouTube channel the honest way, explained in Bangla.",
+   "price": 399,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 18 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "18-page PDF guide in Bangla",
+    "First-10-videos plan",
+    "Day-by-day 30-day plan",
+    "Title and thumbnail formulas"
+   ],
+   "learn": [
+    "Channel setup step by step",
+    "Honest monetisation requirements",
+    "Shorts vs long videos compared",
+    "12 common mistakes to avoid"
+   ],
+   "language": "Bangla",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "YouTube Channel Start Guide (Bangla) | Tech Store",
+    "description": "Start and grow a YouTube channel the honest way, explained in Bangla."
+   }
+  },
+  {
+   "slug": "facebook-page-growth-guide-bangla",
+   "order": 8,
+   "name": "Facebook Page Growth Guide (Bangla)",
+   "categoryId": "ebooks",
+   "description": "Set up and grow a Facebook creator page with organic content, in Bangla.",
+   "price": 399,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 12 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "12-page PDF guide in Bangla",
+    "Full page setup checklist",
+    "30-day content plan",
+    "Weekly review routine"
+   ],
+   "learn": [
+    "Hook formulas with Bangla examples",
+    "Watch-time and retention tactics",
+    "Comment and inbox handling",
+    "No bought followers, ever"
+   ],
+   "language": "Bangla",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Facebook Page Growth Guide (Bangla) | Tech Store",
+    "description": "Set up and grow a Facebook creator page with organic content, in Bangla."
+   }
+  },
+  {
+   "slug": "instagram-growth-guide-bangla",
+   "order": 9,
+   "name": "Instagram Growth Guide (Bangla)",
+   "categoryId": "ebooks",
+   "description": "Grow on Instagram with Reels, hooks and an honest organic plan, in Bangla.",
+   "price": 399,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 20 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "20-page PDF guide in Bangla",
+    "Reels production system",
+    "30-day posting plan",
+    "Insights reading guide"
+   ],
+   "learn": [
+    "10 hook formulas with examples",
+    "Stories and Highlights strategy",
+    "Honest hashtag guidance",
+    "Staged 0 to 1,000 follower plan"
+   ],
+   "language": "Bangla",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Instagram Growth Guide (Bangla) | Tech Store",
+    "description": "Grow on Instagram with Reels, hooks and an honest organic plan, in Bangla."
+   }
+  },
+  {
+   "slug": "tiktok-growth-guide-bangla",
+   "order": 10,
+   "name": "TikTok Growth Guide (Bangla)",
+   "categoryId": "ebooks",
+   "description": "A Bangla guide to TikTok content, hooks and steady organic growth.",
+   "price": 399,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 23 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "23-page PDF guide in Bangla",
+    "12 hook formulas",
+    "30-day content plan",
+    "TikTok LIVE basics"
+   ],
+   "learn": [
+    "How watch time and rewatch drive reach",
+    "8 formats that work in Bangladesh",
+    "Honest monetisation notes for Bangladesh",
+    "10 mistakes that stall growth"
+   ],
+   "language": "Bangla",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "TikTok Growth Guide (Bangla) | Tech Store",
+    "description": "A Bangla guide to TikTok content, hooks and steady organic growth."
+   }
+  },
+  {
+   "slug": "online-shop-start-guide-bangla",
+   "order": 11,
+   "name": "Online Shop Start Guide (Bangla)",
+   "categoryId": "ebooks",
+   "description": "Start an online shop in Bangladesh: page setup, pricing, delivery and COD, in Bangla.",
+   "price": 499,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 25 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "25-page PDF guide in Bangla",
+    "Worked pricing example",
+    "Customer message templates",
+    "30-day launch plan"
+   ],
+   "learn": [
+    "Facebook shop and Daraz basics",
+    "Phone product photography",
+    "COD and courier handling in Bangladesh",
+    "Fraud and return handling"
+   ],
+   "language": "Bangla",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Online Shop Start Guide (Bangla) | Tech Store",
+    "description": "Start an online shop in Bangladesh: page setup, pricing, delivery and COD, in Bangla."
+   }
+  },
+  {
+   "slug": "logo-design-guide-bangla",
+   "order": 12,
+   "name": "Logo Design Guide (Bangla)",
+   "categoryId": "ebooks",
+   "description": "Logo design principles and step-by-step walkthroughs, in Bangla.",
+   "price": 399,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 30 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "30-page PDF guide in Bangla",
+    "3 step-by-step logo walkthroughs",
+    "Colour psychology table",
+    "8 practice exercises"
+   ],
+   "learn": [
+    "5 logo types with examples",
+    "Free tools reviewed honestly",
+    "PNG, SVG and PDF formats explained",
+    "Client delivery folder structure"
+   ],
+   "language": "Bangla",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Logo Design Guide (Bangla) | Tech Store",
+    "description": "Logo design principles and step-by-step walkthroughs, in Bangla."
+   }
+  },
+  {
+   "slug": "bangla-kids-story-book",
+   "order": 13,
+   "name": "Bangla Kids Story Book",
+   "categoryId": "ebooks",
+   "description": "Five original Bangla moral stories for children, with a one-line lesson in each.",
+   "price": 299,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 5 stories",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "15-page PDF story book",
+    "5 original Bangla stories",
+    "A moral at the end of each story",
+    "Note page for parents"
+   ],
+   "learn": [
+    "Stories about kindness and honesty",
+    "Hard work, curiosity and helping others",
+    "Simple language for young readers",
+    "Read-aloud friendly"
+   ],
+   "language": "Bangla",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Bangla Kids Story Book | Tech Store",
+    "description": "Five original Bangla moral stories for children, with a one-line lesson in each."
+   }
+  },
+  {
+   "slug": "ai-prompt-pack-for-freelancers-100-prompts",
+   "order": 14,
+   "name": "AI Prompt Pack for Freelancers — 100 Prompts",
+   "categoryId": "prompts",
+   "description": "100 copy-paste prompts for proposals, scripts, design briefs and client work.",
+   "price": 499,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 36 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "36-page PDF prompt pack",
+    "100 copy-paste prompts",
+    "Prompts in 8 categories",
+    "A usage note with every prompt"
+   ],
+   "learn": [
+    "Proposals and gig descriptions",
+    "Video scripts and social posts",
+    "Client emails and product descriptions",
+    "YouTube titles and hooks"
+   ],
+   "language": "English + Banglish",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "AI Prompt Pack for Freelancers — 100 Prompts | Tech Store",
+    "description": "100 copy-paste prompts for proposals, scripts, design briefs and client work."
+   }
+  },
+  {
+   "slug": "ai-image-prompt-pack-200-prompts",
+   "order": 15,
+   "name": "AI Image Prompt Pack — 200 Prompts",
+   "categoryId": "prompts",
+   "description": "200 copy-paste image prompts with the best free tool for each.",
+   "price": 599,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 47 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "47-page PDF prompt pack",
+    "200 copy-paste image prompts",
+    "25 prompts in each of 8 categories",
+    "Best free tool named for every prompt"
+   ],
+   "learn": [
+    "Portraits and product photos",
+    "Posters, thumbnails and logos",
+    "3D characters and backgrounds",
+    "A one-line tip with every prompt"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "AI Image Prompt Pack — 200 Prompts | Tech Store",
+    "description": "200 copy-paste image prompts with the best free tool for each."
+   }
+  },
+  {
+   "slug": "ai-tools-directory-2026-100-tools",
+   "order": 16,
+   "name": "AI Tools Directory 2026 — 100 Tools",
+   "categoryId": "ebooks",
+   "description": "100 AI tools organised by category, with free-plan notes for each.",
+   "price": 499,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 23 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "23-page PDF directory",
+    "100 tools in 10 categories",
+    "Free-plan note for every tool",
+    "A free starter stack suggestion"
+   ],
+   "learn": [
+    "Chat, image, video and voice tools",
+    "Writing, design and coding tools",
+    "Honest free vs paid labels",
+    "How to choose the right tool"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "AI Tools Directory 2026 — 100 Tools | Tech Store",
+    "description": "100 AI tools organised by category, with free-plan notes for each."
+   }
+  },
+  {
+   "slug": "50-viral-shorts-script-pack",
+   "order": 17,
+   "name": "50 Viral Shorts Script Pack",
+   "categoryId": "content",
+   "description": "50 ready Banglish Reels and Shorts scripts with hooks and CTAs.",
+   "price": 499,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 54 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "54-page PDF script pack",
+    "50 complete short scripts",
+    "Hook, body and CTA in every script",
+    "Topics across AI and tech"
+   ],
+   "learn": [
+    "Hook in the first 3 seconds",
+    "About 100 to 150 speakable words each",
+    "Made for Reels, Shorts and TikTok",
+    "Structured on formats that retain viewers"
+   ],
+   "language": "Banglish",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "50 Viral Shorts Script Pack | Tech Store",
+    "description": "50 ready Banglish Reels and Shorts scripts with hooks and CTAs."
+   }
+  },
+  {
+   "slug": "30-day-social-media-content-calendar",
+   "order": 18,
+   "name": "30-Day Social Media Content Calendar",
+   "categoryId": "content",
+   "description": "A day-by-day 30-day posting plan for a tech or AI page.",
+   "price": 299,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 6 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "30-day posting calendar (PDF)",
+    "A topic, hook and CTA for every day",
+    "Weekly review checklist",
+    "Topic reuse tips"
+   ],
+   "learn": [
+    "Reels, posters, carousels and stories",
+    "One secret topic every week",
+    "Bangladesh posting-time suggestions",
+    "Built for a tech or AI page"
+   ],
+   "language": "Banglish",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "30-Day Social Media Content Calendar | Tech Store",
+    "description": "A day-by-day 30-day posting plan for a tech or AI page."
+   }
+  },
+  {
+   "slug": "cv-resume-template-pack",
+   "order": 19,
+   "name": "CV / Resume Template Pack",
+   "categoryId": "templates",
+   "description": "Five fill-in CV templates for freelancers, editors, designers and graduates.",
+   "price": 399,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 5 templates",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "29-page PDF pack",
+    "5 complete CV templates",
+    "Example wording for every section",
+    "Full guide to filling and sending"
+   ],
+   "learn": [
+    "Freelancer, editor and designer CVs",
+    "Virtual assistant and graduate CVs",
+    "Strong vs weak bullet examples",
+    "ATS keyword and formatting tips"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "CV / Resume Template Pack | Tech Store",
+    "description": "Five fill-in CV templates for freelancers, editors, designers and graduates."
+   }
+  },
+  {
+   "slug": "freelancing-proposal-template-pack",
+   "order": 20,
+   "name": "Freelancing Proposal Template Pack",
+   "categoryId": "templates",
+   "description": "Ten ready proposal templates for Fiverr, Upwork and direct clients.",
+   "price": 399,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 10 templates",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "41-page PDF pack",
+    "10 full proposal templates",
+    "Pricing message templates",
+    "Follow-up message templates"
+   ],
+   "learn": [
+    "Fiverr, Upwork and direct clients",
+    "A why-this-works note per template",
+    "Deposit and price-increase wording",
+    "60-second pre-send checklist"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Freelancing Proposal Template Pack | Tech Store",
+    "description": "Ten ready proposal templates for Fiverr, Upwork and direct clients."
+   }
+  },
+  {
+   "slug": "business-email-template-pack-40-emails",
+   "order": 21,
+   "name": "Business Email Template Pack — 40 Emails",
+   "categoryId": "templates",
+   "description": "40 ready business emails for clients, payments and partnerships.",
+   "price": 399,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 34 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "34-page PDF pack",
+    "40 ready business emails",
+    "Subject lines for every email",
+    "Tone guide and pre-send checklist"
+   ],
+   "learn": [
+    "Payment requests and late follow-ups",
+    "Quotations, proposals and updates",
+    "Complaint and refund replies",
+    "Partnership and job emails"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Business Email Template Pack — 40 Emails | Tech Store",
+    "description": "40 ready business emails for clients, payments and partnerships."
+   }
+  },
+  {
+   "slug": "notion-productivity-template-pack",
+   "order": 22,
+   "name": "Notion Productivity Template Pack",
+   "categoryId": "templates",
+   "description": "Five Notion templates written out in full, ready to rebuild step by step.",
+   "price": 499,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 23 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "23-page PDF pack",
+    "5 complete Notion templates",
+    "Full property tables and views",
+    "Numbered rebuild steps"
+   ],
+   "learn": [
+    "Personal dashboard and client tracker",
+    "Content planner and finance tracker",
+    "Goal and habit tracker",
+    "Honest Notion free-plan limits"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Notion Productivity Template Pack | Tech Store",
+    "description": "Five Notion templates written out in full, ready to rebuild step by step."
+   }
+  },
+  {
+   "slug": "website-template-pack-3-html-templates",
+   "order": 23,
+   "name": "Website Template Pack — 3 HTML Templates",
+   "categoryId": "templates",
+   "description": "Three complete single-file HTML website templates plus a customising guide.",
+   "price": 599,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "HTML files + guide PDF",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "3 single-file HTML templates",
+    "15-page customising guide (PDF)",
+    "Portfolio, agency and shop layouts",
+    "Free publishing steps for Vercel and Netlify"
+   ],
+   "learn": [
+    "Mobile-responsive designs",
+    "Edit name, text, images and links",
+    "No build tools needed",
+    "Navy and glowing-blue styling"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Website Template Pack — 3 HTML Templates | Tech Store",
+    "description": "Three complete single-file HTML website templates plus a customising guide."
+   }
+  },
+  {
+   "slug": "small-business-toolkit",
+   "order": 24,
+   "name": "Small Business Toolkit",
+   "categoryId": "templates",
+   "description": "Invoice, quotation, price list and order templates for Bangladeshi small businesses.",
+   "price": 399,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 10 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "10-page PDF toolkit",
+    "6 fill-in business templates",
+    "Field-by-field usage guide",
+    "bKash, Nagad and bank payment blocks"
+   ],
+   "learn": [
+    "Invoice and quotation templates",
+    "Price list and client order sheet",
+    "Delivery tracker with COD column",
+    "Monthly income and expense sheet"
+   ],
+   "language": "Bangla + English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Small Business Toolkit | Tech Store",
+    "description": "Invoice, quotation, price list and order templates for Bangladeshi small businesses."
+   }
+  },
+  {
+   "slug": "budget-planner-pack",
+   "order": 25,
+   "name": "Budget Planner Pack",
+   "categoryId": "templates",
+   "description": "Budget, savings, loan and expense sheets with a Bangla and English guide.",
+   "price": 299,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF, 17 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "17-page PDF planner pack",
+    "5 money worksheets",
+    "Worked examples with real numbers",
+    "Monthly review checklist"
+   ],
+   "learn": [
+    "Monthly budget sheet",
+    "Savings goal and loan trackers",
+    "Daily expense log",
+    "Seller price-calculation sheet"
+   ],
+   "language": "Bangla + English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Budget Planner Pack | Tech Store",
+    "description": "Budget, savings, loan and expense sheets with a Bangla and English guide."
+   }
+  },
+  {
+   "slug": "thumbnail-template-pack",
+   "order": 26,
+   "name": "Thumbnail Template Pack",
+   "categoryId": "designs",
+   "description": "15 thumbnail layout recipes with sizes, colour combos and headline formulas.",
+   "price": 499,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF + 5 sample thumbnails",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "16-page PDF recipe book",
+    "15 thumbnail layout recipes",
+    "5 ready sample thumbnails (PNG)",
+    "Quick-pick table and 10-second test"
+   ],
+   "learn": [
+    "Sizes for 1280x720 and 1080x1920",
+    "Colour combos in the Tech Store palette",
+    "Banglish and English headline formulas",
+    "Do and don't list per recipe"
+   ],
+   "language": "Banglish",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Thumbnail Template Pack | Tech Store",
+    "description": "15 thumbnail layout recipes with sizes, colour combos and headline formulas."
+   }
+  },
+  {
+   "slug": "ai-design-resource-pack-12-images",
+   "order": 27,
+   "name": "AI Design Resource Pack — 12 Images",
+   "categoryId": "designs",
+   "description": "12 premium navy-and-blue AI design images for posters and thumbnails.",
+   "price": 399,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PNG images + guide",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "12 AI design images (PNG)",
+    "Short usage guide (PDF)",
+    "Navy and glowing-blue themes",
+    "Robot, astronaut, rocket and more"
+   ],
+   "learn": [
+    "Poster and thumbnail backgrounds",
+    "Presentation-ready artwork",
+    "No text baked into the images",
+    "Use notes included"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "AI Design Resource Pack — 12 Images | Tech Store",
+    "description": "12 premium navy-and-blue AI design images for posters and thumbnails."
+   }
+  },
+  {
+   "slug": "ai-stock-photo-pack-vol-1-12-photos",
+   "order": 28,
+   "name": "AI Stock Photo Pack Vol. 1 — 12 Photos",
+   "categoryId": "designs",
+   "description": "12 photorealistic AI stock photos for business and creator content.",
+   "price": 399,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PNG images + guide",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "12 AI stock photos (PNG)",
+    "Guide with keywords per photo",
+    "Business and creator scenes",
+    "Suggested uses for every photo"
+   ],
+   "learn": [
+    "Meetings, freelancing and delivery",
+    "Online shopping and teaching",
+    "Small shop and support scenes",
+    "No logos or text in images"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "AI Stock Photo Pack Vol. 1 — 12 Photos | Tech Store",
+    "description": "12 photorealistic AI stock photos for business and creator content."
+   }
+  },
+  {
+   "slug": "print-design-ai-is-my-team-t-shirt",
+   "order": 29,
+   "name": "Print Design — AI IS MY TEAM (T-shirt)",
+   "categoryId": "designs",
+   "description": "A glowing blue robot T-shirt design reading AI IS MY TEAM, on a transparent background.",
+   "price": 499,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "Transparent PNG",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "Transparent PNG design file",
+    "1600x1600 resolution",
+    "Ready for print-on-demand upload",
+    "Robot artwork with bold lettering"
+   ],
+   "learn": [
+    "Transparent background",
+    "Works on dark and light shirts",
+    "Premium glowing-blue style",
+    "Designed for creators"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Print Design — AI IS MY TEAM (T-shirt) | Tech Store",
+    "description": "A glowing blue robot T-shirt design reading AI IS MY TEAM, on a transparent background."
+   }
+  },
+  {
+   "slug": "free-pdf-guide",
+   "order": 30,
+   "name": "Free PDF Guide",
+   "categoryId": "free",
+   "description": "Our free PDF guide, shared through the Tech Prothoy WhatsApp channel.",
+   "price": 0,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "PDF guide via WhatsApp channel",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "Free PDF guide",
+    "Delivered in the WhatsApp channel",
+    "New guides announced on the channel",
+    "No payment needed"
+   ],
+   "learn": [
+    "Join the channel to receive it",
+    "Guides in Bangla",
+    "Made for AI and tech learners",
+    "Completely free"
+   ],
+   "language": "Bangla",
+   "gumroadUrl": "",
+   "externalUrl": "https://whatsapp.com/channel/0029VbEbYSH4Spk9FcXSzw25",
+   "coverImage": "",
+   "deliveryMode": "external",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Free PDF Guide | Tech Store",
+    "description": "Our free PDF guide, shared through the Tech Prothoy WhatsApp channel."
+   }
+  },
+  {
+   "slug": "free-ai-tools-articles",
+   "order": 31,
+   "name": "Free AI Tools Articles",
+   "categoryId": "free",
+   "description": "Five free beginner-friendly articles about AI tools on the AI Tools Hub website.",
+   "price": 0,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "5 free articles (web)",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "5 free articles",
+    "Read online, no signup",
+    "Beginner-friendly topics",
+    "New articles added over time"
+   ],
+   "learn": [
+    "Free AI tools to try first",
+    "Making your first AI video",
+    "ChatGPT vs Claude vs Gemini",
+    "AI photo editing tools"
+   ],
+   "language": "English",
+   "gumroadUrl": "",
+   "externalUrl": "https://ai-tools-hub-ashen.vercel.app",
+   "coverImage": "",
+   "deliveryMode": "external",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Free AI Tools Articles | Tech Store",
+    "description": "Five free beginner-friendly articles about AI tools on the AI Tools Hub website."
+   }
+  },
+  {
+   "slug": "ai-automation-setup-for-facebook-page",
+   "order": 32,
+   "name": "AI Automation Setup for Facebook Page",
+   "categoryId": "services",
+   "description": "We set up Meta AI auto-reply and comment automation on your Facebook Page.",
+   "price": 2500,
+   "oldPrice": 0,
+   "createdDate": "2026-12-04",
+   "featured": false,
+   "format": "Setup service by Grafexo",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "Meta Business Agent configuration",
+    "Comment-to-message automation",
+    "Testing and handover",
+    "Setup by Grafexo"
+   ],
+   "learn": [
+    "Replies in your customers' language",
+    "Appointment booking option available",
+    "Honest scope: new and inactive chats",
+    "Order by messaging the Page"
+   ],
+   "language": "Bangla + English",
+   "gumroadUrl": "",
+   "externalUrl": "https://www.facebook.com/TechProthoy",
+   "coverImage": "",
+   "deliveryMode": "external",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "AI Automation Setup for Facebook Page | Tech Store",
+    "description": "We set up Meta AI auto-reply and comment automation on your Facebook Page."
+   }
+  },
+  {
+   "slug": "the-complete-ai-guide-english-edition",
+   "order": 33,
+   "name": "The Complete AI Guide — English Edition",
+   "categoryId": "ebooks",
+   "description": "A complete, detailed guide to using AI tools for work, content and business.",
+   "price": 499,
+   "oldPrice": 0,
+   "createdDate": "2026-12-05",
+   "featured": false,
+   "format": "PDF, 111 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "111-page PDF ebook",
+    "Step-by-step guides for the main AI tools",
+    "Copy-ready prompts with explanations",
+    "Checklists and practice exercises"
+   ],
+   "learn": [
+    "Chat, image, video and voice AI tools",
+    "Writing, research and everyday work with AI",
+    "Using AI for content and small business tasks",
+    "Free vs paid tools, chosen honestly"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "/covers/ai_guide.jpg",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "The Complete AI Guide — English Edition | Tech Store",
+    "description": "A complete, detailed guide to using AI tools for work, content and business."
+   }
+  },
+  {
+   "slug": "capcut-video-editing-guide-english-edition",
+   "order": 34,
+   "name": "CapCut Video Editing Guide — English Edition",
+   "categoryId": "ebooks",
+   "description": "Complete CapCut editing, from the basics to advanced effects, captions and export settings.",
+   "price": 499,
+   "oldPrice": 0,
+   "createdDate": "2026-12-05",
+   "featured": false,
+   "format": "PDF, 198 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "198-page PDF ebook",
+    "Beginner-to-advanced editing workflow",
+    "Caption, effects and audio chapters",
+    "Export settings for every platform"
+   ],
+   "learn": [
+    "Cuts, transitions and speed ramping",
+    "Auto captions and text effects",
+    "Colour, overlays and keyframe animation",
+    "Clean exports for Reels, Shorts and TikTok"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "/covers/capcut.jpg",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "CapCut Video Editing Guide — English Edition | Tech Store",
+    "description": "Complete CapCut editing, from the basics to advanced effects, captions and export settings."
+   }
+  },
+  {
+   "slug": "freelancing-roadmap-english-edition",
+   "order": 35,
+   "name": "Freelancing Roadmap — English Edition",
+   "categoryId": "ebooks",
+   "description": "A step-by-step roadmap from first skill to first client and steady freelance work, with no hype.",
+   "price": 499,
+   "oldPrice": 0,
+   "createdDate": "2026-12-05",
+   "featured": false,
+   "format": "PDF, 169 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "169-page PDF ebook",
+    "Week-by-week action roadmap",
+    "Pricing and proposal guidance",
+    "Client-finding checklists"
+   ],
+   "learn": [
+    "Choosing a skill with honest difficulty notes",
+    "Fiverr, Upwork and direct client routes",
+    "Writing proposals that get replies",
+    "Payments, pricing and scams to avoid"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "/covers/freelancing.jpg",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Freelancing Roadmap — English Edition | Tech Store",
+    "description": "A step-by-step roadmap from first skill to first client and steady freelance work, with no hype."
+   }
+  },
+  {
+   "slug": "canva-design-guide-english-edition",
+   "order": 36,
+   "name": "Canva Design Guide — English Edition",
+   "categoryId": "ebooks",
+   "description": "Canva from the basics to professional designs for social media and business.",
+   "price": 449,
+   "oldPrice": 0,
+   "createdDate": "2026-12-05",
+   "featured": false,
+   "format": "PDF, 121 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "121-page PDF ebook",
+    "Step-by-step design walkthroughs",
+    "Free vs Pro limits explained honestly",
+    "Practice exercises throughout"
+   ],
+   "learn": [
+    "Posters, thumbnails, logos and covers",
+    "Colour, fonts and spacing principles",
+    "Brand kits and reusable templates",
+    "Correct sizes and export settings"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "/covers/canva.jpg",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Canva Design Guide — English Edition | Tech Store",
+    "description": "Canva from the basics to professional designs for social media and business."
+   }
+  },
+  {
+   "slug": "online-shop-guide-english-edition",
+   "order": 37,
+   "name": "Online Shop Guide — English Edition",
+   "categoryId": "ebooks",
+   "description": "Starting and running an online shop: products, pages, orders, delivery and growth.",
+   "price": 449,
+   "oldPrice": 0,
+   "createdDate": "2026-12-05",
+   "featured": false,
+   "format": "PDF, 101 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "101-page PDF ebook",
+    "Shop setup checklists",
+    "Order and delivery workflow",
+    "Worked pricing examples"
+   ],
+   "learn": [
+    "Choosing products and setting prices",
+    "Running a shop page that converts",
+    "Taking orders and handling delivery",
+    "Growing repeat customers honestly"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "/covers/online_shop.jpg",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Online Shop Guide — English Edition | Tech Store",
+    "description": "Starting and running an online shop: products, pages, orders, delivery and growth."
+   }
+  },
+  {
+   "slug": "youtube-channel-start-guide-english-edition",
+   "order": 38,
+   "name": "YouTube Channel Start Guide — English Edition",
+   "categoryId": "ebooks",
+   "description": "Starting a YouTube channel the right way: niche, setup, first videos and growth.",
+   "price": 449,
+   "oldPrice": 0,
+   "createdDate": "2026-12-05",
+   "featured": false,
+   "format": "PDF, 102 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "102-page PDF ebook",
+    "Channel setup checklist",
+    "First-10-videos plan",
+    "Title and thumbnail formulas"
+   ],
+   "learn": [
+    "Picking a niche you can sustain",
+    "Uploading and optimising your first videos",
+    "Shorts vs long videos compared",
+    "Honest monetisation requirements"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "/covers/youtube.jpg",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "YouTube Channel Start Guide — English Edition | Tech Store",
+    "description": "Starting a YouTube channel the right way: niche, setup, first videos and growth."
+   }
+  },
+  {
+   "slug": "facebook-page-growth-guide-english-edition",
+   "order": 39,
+   "name": "Facebook Page Growth Guide — English Edition",
+   "categoryId": "ebooks",
+   "description": "Growing a Facebook Page with content systems, reach and monetization readiness.",
+   "price": 449,
+   "oldPrice": 0,
+   "createdDate": "2026-12-05",
+   "featured": false,
+   "format": "PDF, 100 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "100-page PDF ebook",
+    "Full page setup checklist",
+    "30-day content plan",
+    "Weekly review routine"
+   ],
+   "learn": [
+    "Hooks and formats that hold attention",
+    "Watch-time and retention tactics",
+    "Comment and inbox handling",
+    "Preparing a page for monetization"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "/covers/page_growth.jpg",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Facebook Page Growth Guide — English Edition | Tech Store",
+    "description": "Growing a Facebook Page with content systems, reach and monetization readiness."
+   }
+  },
+  {
+   "slug": "instagram-growth-guide-english-edition",
+   "order": 40,
+   "name": "Instagram Growth Guide — English Edition",
+   "categoryId": "ebooks",
+   "description": "Growing on Instagram: profile setup, reels, a posting system and audience building.",
+   "price": 449,
+   "oldPrice": 0,
+   "createdDate": "2026-12-05",
+   "featured": false,
+   "format": "PDF, 126 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "126-page PDF ebook",
+    "Reels production system",
+    "30-day posting plan",
+    "Insights reading guide"
+   ],
+   "learn": [
+    "Profile and bio that convert visitors",
+    "Hook formulas with examples",
+    "Stories and Highlights strategy",
+    "A staged, honest growth plan"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "/covers/instagram.jpg",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Instagram Growth Guide — English Edition | Tech Store",
+    "description": "Growing on Instagram: profile setup, reels, a posting system and audience building."
+   }
+  },
+  {
+   "slug": "tiktok-growth-guide-english-edition",
+   "order": 41,
+   "name": "TikTok Growth Guide — English Edition",
+   "categoryId": "ebooks",
+   "description": "Growing on TikTok with a content system, strong hooks, posting rhythm and analytics.",
+   "price": 449,
+   "oldPrice": 0,
+   "createdDate": "2026-12-05",
+   "featured": false,
+   "format": "PDF, 111 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "111-page PDF ebook",
+    "Hook formulas with examples",
+    "30-day content plan",
+    "Analytics reading guide"
+   ],
+   "learn": [
+    "How watch time and rewatch drive reach",
+    "Formats that work for new accounts",
+    "Posting times and consistency systems",
+    "Mistakes that stall growth"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "/covers/tiktok.jpg",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "TikTok Growth Guide — English Edition | Tech Store",
+    "description": "Growing on TikTok with a content system, strong hooks, posting rhythm and analytics."
+   }
+  },
+  {
+   "slug": "logo-design-guide-english-edition",
+   "order": 42,
+   "name": "Logo Design Guide — English Edition",
+   "categoryId": "ebooks",
+   "description": "Logo design principles and workflow, from client brief to final files.",
+   "price": 449,
+   "oldPrice": 0,
+   "createdDate": "2026-12-05",
+   "featured": false,
+   "format": "PDF, 101 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "101-page PDF ebook",
+    "Step-by-step logo walkthroughs",
+    "Colour psychology table",
+    "Practice exercises"
+   ],
+   "learn": [
+    "The main logo types, with examples",
+    "Taking a brief and sketching concepts",
+    "Free tools reviewed honestly",
+    "Delivering PNG, SVG and PDF files"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Logo Design Guide — English Edition | Tech Store",
+    "description": "Logo design principles and workflow, from client brief to final files."
+   }
+  },
+  {
+   "slug": "kids-story-book-english-edition",
+   "order": 43,
+   "name": "Kids Story Book — English Edition",
+   "categoryId": "ebooks",
+   "description": "21 original stories for children — fun tales with a gentle moral in each.",
+   "price": 399,
+   "oldPrice": 0,
+   "createdDate": "2026-12-05",
+   "featured": false,
+   "format": "PDF, 111 pages",
+   "device": "Any phone, tablet or computer",
+   "includes": [
+    "111-page PDF story book",
+    "21 original English stories",
+    "A moral at the end of each story",
+    "Note page for parents"
+   ],
+   "learn": [
+    "Stories about kindness and honesty",
+    "Hard work, curiosity and helping others",
+    "Simple language for young readers",
+    "Read-aloud friendly"
+   ],
+   "language": "English",
+   "gumroadUrl": "https://prothoy.gumroad.com",
+   "externalUrl": "",
+   "coverImage": "",
+   "deliveryMode": "gumroad",
+   "status": "published",
+   "trending": false,
+   "seo": {
+    "title": "Kids Story Book — English Edition | Tech Store",
+    "description": "21 original stories for children — fun tales with a gentle moral in each."
+   }
+  }
+ ],
+ "bundles": [
+  {
+   "slug": "ai",
+   "name": "AI Productivity Collection",
+   "description": "Prompts and tools to get more done.",
+   "gradient": "#7957E8,#3a2a8c",
+   "productSlugs": [
+    "ai-prompt-pack-for-freelancers-100-prompts",
+    "ai-image-prompt-pack-200-prompts",
+    "ai-tools-directory-2026-100-tools",
+    "notion-productivity-template-pack"
+   ]
+  },
+  {
+   "slug": "biz",
+   "name": "Business Growth Bundle",
+   "description": "Guides and templates to grow your business.",
+   "gradient": "#171725,#4b3aa8",
+   "productSlugs": [
+    "freelancing-roadmap-bangla",
+    "freelancing-proposal-template-pack",
+    "business-email-template-pack-40-emails",
+    "small-business-toolkit"
+   ]
+  },
+  {
+   "slug": "cre",
+   "name": "Creator Toolkit",
+   "description": "Content and designs for creators.",
+   "gradient": "#5b6cf0,#c05cd8",
+   "productSlugs": [
+    "50-viral-shorts-script-pack",
+    "30-day-social-media-content-calendar",
+    "thumbnail-template-pack",
+    "capcut-video-editing-guide-bangla"
+   ]
+  },
+  {
+   "slug": "pre",
+   "name": "Premium Digital Resources",
+   "description": "Our most complete resources in one place.",
+   "gradient": "#2b2b4a,#7957E8",
+   "productSlugs": [
+    "ai-video-mastery-create-viral-reels-and-shorts-with-ai-tools",
+    "ai-powered-business-premium-bundle",
+    "ai-image-prompt-pack-200-prompts"
+   ]
+  }
+ ]
+}
